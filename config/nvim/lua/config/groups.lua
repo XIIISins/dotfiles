@@ -163,7 +163,12 @@ function M.setup()
 		end,
 	})
 	-- the winbar of every window showing a changed buffer has to follow modified flags and renames
-	vim.api.nvim_create_autocmd({ "BufModifiedSet", "BufFilePost" }, {
+	-- (not every nvim build has BufModifiedSet, so fall back to the events that flip the flag)
+	local events = { "BufFilePost", "BufWritePost", "TextChanged", "TextChangedI" }
+	if vim.fn.exists("##BufModifiedSet") == 1 then
+		events = { "BufModifiedSet", "BufFilePost" }
+	end
+	vim.api.nvim_create_autocmd(events, {
 		group = group,
 		callback = function()
 			vim.cmd.redrawstatus({ bang = true })
