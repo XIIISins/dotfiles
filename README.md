@@ -47,7 +47,8 @@ repo directory so nothing breaks. The backup stays complete.
   commit (`owner/repo@ref`); `fisher_outdated` shows which pins are behind
   upstream (tag pins against the newest tag, commit pins against HEAD), and
   an interactive shell runs it weekly in the background and prints the result
-  on the next start. Plugin files are not tracked: on a fresh machine the
+  on the next start; changing `fish_plugins` drops that result and checks
+  again. Plugin files are not tracked: on a fresh machine the
   first interactive shell installs fisher (pinned), runs `fisher update`,
   applies `tide-settings.fish` and restarts. Needs `curl`, `git` and network.
   Abbreviations (git, `!!`) are in `config.fish` and need
