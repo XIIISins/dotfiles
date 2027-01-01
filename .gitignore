@@ -25,9 +25,11 @@ config/fish/conf.d/_tide_init.fish
 config/fish/conf.d/fzf.fish
 config/fish/conf.d/nvm.fish
 config/fish/functions/_fzf_configure_bindings_help.fish
+config/fish/functions/_fzf_extract_git_status_paths.fish
 config/fish/functions/_fzf_extract_var_info.fish
 config/fish/functions/_fzf_preview_changed_file.fish
 config/fish/functions/_fzf_preview_file.fish
+config/fish/functions/_fzf_raw_mode_prompt.fish
 config/fish/functions/_fzf_report_diff_type.fish
 config/fish/functions/_fzf_report_file_type.fish
 config/fish/functions/_fzf_search_directory.fish
