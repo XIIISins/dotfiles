@@ -2,6 +2,7 @@
 
 # machine-local or generated; install.sh carries these across on first link
 config/fish/fish_variables
+config/fish/fisher_records
 config/tmux/plugins/
 config/karabiner/automatic_backups/
 # btop rewrites its settings on exit; only the theme is tracked

@@ -82,11 +82,11 @@ for f in $config_dir/config-local.fish $local_dir/fish/config.fish
 end
 
 # New machine: install fisher and the plugins listed in fish_plugins, then apply the
-# tracked tide settings (fisher pinned to the 4.4.8 commit). Runs in a non-interactive child so tide skips its first-run prompts.
+# tracked tide settings (fisher pinned to the 5.0.0 commit). Runs in a non-interactive child so tide skips its first-run prompts.
 if status is-interactive; and not functions -q fisher; and test -f $config_dir/fish_plugins; and type -q curl
     echo "fish: installing fisher plugins..."
     fish -c '
-        curl -sL --connect-timeout 3 --max-time 20 https://raw.githubusercontent.com/jorgebucaran/fisher/a04308be92daa6cfecdbb0ca58b1e8508664cff2/functions/fisher.fish | source
+        curl -sL --connect-timeout 3 --max-time 20 https://raw.githubusercontent.com/jorgebucaran/fisher/1e440bf2e12e171dc8a33c27839faa2b81180bd1/functions/fisher.fish | source
         and fisher update
         and source $argv[1]/tide-settings.fish
     ' $config_dir
