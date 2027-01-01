@@ -79,7 +79,7 @@ only) when a task needs something that is only there:
   nvim dashboard header) live in `$XDG_CONFIG_HOME/local/<tool>/`, outside
   the repo.
 - Machine-local or generated, already gitignored:
-  `config/fish/fish_variables`, the old `config/fish/config-local.fish` and
+  `config/fish/fish_variables`, `config/fish/fisher_records`, the old `config/fish/config-local.fish` and
   `config/git/config.local` (still read during the move),
   `config/tmux/plugins/`, `config/karabiner/automatic_backups/`, and the
   fisher-installed plugin files in `config/fish/` (completions, conf.d,
